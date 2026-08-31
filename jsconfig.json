@@ -1,9 +1,18 @@
 {
-    "compilerOptions": {
-        "baseUrl": ".",
-        "paths": {
-            "#*":["src/*"]
-        }
-    },
-    "include": ["src"]
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "ignoreDeprecations": "5.0",
+    "paths": {
+      "#components": ["./src/components"],
+      "#constants": ["./src/constants"],
+      "#store/*": ["./src/store/*"],
+      "#hoc/*": ["./src/hoc/*"],
+      "#windows": ["./src/windows"],
+      "#*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
 }
