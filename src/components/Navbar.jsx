@@ -3,12 +3,14 @@ import React, { useEffect, useRef } from "react";
 import dayjs from "dayjs";
 import useWindowStore from "#store/window";
 import useLocationStore from "#store/location";
+import useSpotlightStore from "#store/spotlight";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
 const Navbar = () => {
   const { openWindow } = useWindowStore();
   const { setActiveLocation } = useLocationStore();
+  const { openSpotlight } = useSpotlightStore();
   const navRef = useRef(null);
   const timeRef = useRef(null);
 
@@ -53,6 +55,17 @@ const Navbar = () => {
     }
   };
 
+  const handleIconClick = (id) => {
+    if (id === 2) {
+      // Search icon -> open Spotlight Search
+      openSpotlight();
+    } else if (id === 3) {
+      // User icon -> open About
+      setActiveLocation(locations.about);
+      openWindow("finder");
+    }
+  };
+
   return (
     <nav ref={navRef} style={{ opacity: 0 }} className="text-slate-900">
       <div>
@@ -63,7 +76,7 @@ const Navbar = () => {
             <li
               key={id}
               onClick={() => handleNavClick(name, type)}
-              className="rounded-md px-2 py-1 transition-colors duration-300 hover:bg-black/5"
+              className="rounded-md px-2 py-1 transition-colors duration-300 hover:bg-black/5 cursor-pointer"
             >
               <p className="text-slate-900">{name}</p>
             </li>
@@ -76,7 +89,9 @@ const Navbar = () => {
           {navIcons.map(({ id, img }) => (
             <li
               key={id}
-              className="rounded-md p-1 transition-colors duration-300 hover:bg-black/5"
+              onClick={() => handleIconClick(id)}
+              className="rounded-md p-1 transition-colors duration-300 hover:bg-black/5 cursor-pointer"
+              title={id === 2 ? "Spotlight Search (Cmd+K)" : id === 3 ? "About Samir" : undefined}
             >
               <img src={img} alt={`icon-${id}`} />
             </li>

@@ -1,5 +1,5 @@
-import { Analytics } from "@vercel/analytics/react"
-import { BootScreen, CursorSpotlight, Dock, Home, Navbar, Welcome } from '#components';
+import { Analytics } from "@vercel/analytics/react";
+import { BootScreen, CursorSpotlight, Dock, Home, Navbar, Welcome, SpotlightSearch } from '#components';
 import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { Draggable } from 'gsap/Draggable';
@@ -74,6 +74,7 @@ const App = () => {
       {booted && (
         <main onContextMenu={handleContextMenu}>
           <ContextMenu />
+          <SpotlightSearch />
           <CursorSpotlight />
           <ParallaxBackground />
           <DesktopWidgets />
