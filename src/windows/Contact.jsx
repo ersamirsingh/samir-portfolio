@@ -13,12 +13,12 @@ const Contact = () => {
       <div className="p-5 space-y-5">
         <img
           src="/images/me.jpg"
-          alt="Gaya"
+          alt="Samir"
           className="w-20 rounded-full"
         />
         <h3>Let's Connect</h3>
-        <p>Got an idea? A bug to squash? Or just wanna talk tech? i'm in.</p>
-        <p>singhgaya031@gmail.com</p>
+        <p>Got an idea? A bug to squash? Or just wanna talk tech? I'm in.</p>
+        <p>samirrgpv@gmail.com</p>
         <ul>
           {socials.map(({ id, bg, link, icon, text }) => (
             <li key={id} style={{ backgroundColor: bg }}>

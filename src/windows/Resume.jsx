@@ -16,17 +16,17 @@ const Resume = () => {
     <>
       <div id="window-header">
         <WindowControls target="resume" />
-        <h2>Resume.pdf</h2>
+        <h2>Samir_Singh_Resume.pdf</h2>
         <a
-          href="files/Gaya_Singh_FD.pdf"
-          download
+          href="files/samir_singh_resume_ai.pdf"
+          download="Samir_Singh_Resume.pdf"
           className="cursor-pointer"
           title="Download resume"
         >
           <Download className="icon" />
         </a>
       </div>
-      <Document file="files/Gaya_Singh_FD.pdf">
+      <Document file="files/samir_singh_resume_ai.pdf">
         <Page pageNumber={1} renderTextLayer renderAnnotationLayer />
       </Document>
     </>

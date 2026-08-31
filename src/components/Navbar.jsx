@@ -57,7 +57,7 @@ const Navbar = () => {
     <nav ref={navRef} style={{ opacity: 0 }} className="text-slate-900">
       <div>
         <img src="/images/logo.svg" alt="logo" />
-        <p className="font-bold text-slate-900">Gaya's Portfolio</p>
+        <p className="font-bold text-slate-900">Samir's Portfolio</p>
         <ul>
           {navLinks.map(({ id, name, type }) => (
             <li

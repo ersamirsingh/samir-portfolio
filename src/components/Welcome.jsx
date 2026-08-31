@@ -115,7 +115,7 @@ const Welcome = () => {
     <section id="welcome">
       <p ref={subtitleRef}>
         {renderText(
-          "Hey, I'm Gaya! Welcome to my",
+          "Hey, I'm Samir! Welcome to my",
           "text-3xl font-georama",
           100
         )}

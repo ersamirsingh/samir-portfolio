@@ -83,7 +83,7 @@ const ROW_DELAY = 300; // ms between rows
 
 const Terminal = () => {
   const [history, setHistory] = useState([
-    { type: 'output', content: 'Welcome to GayaOS Terminal v1.0.0' },
+    { type: 'output', content: 'Welcome to SamirOS Terminal v1.0.0' },
     { type: 'output', content: 'Type "help" to see available commands.' }
   ]);
   const [input, setInput] = useState('');
@@ -104,10 +104,10 @@ const Terminal = () => {
     
     switch (trimmed.toLowerCase()) {
       case 'help':
-        newHistory.push({ type: 'output', content: 'Available commands:\n  help            - Show this message\n  whoami          - Who is Gaya?\n  clear           - Clear terminal history\n  show tech stack - Reload tech stacks list\n  play snake      - Experimental hidden game\n\nNote: Do not try anything funny.' });
+        newHistory.push({ type: 'output', content: 'Available commands:\n  help            - Show this message\n  whoami          - Who is Samir?\n  clear           - Clear terminal history\n  show tech stack - Reload tech stacks list\n  play snake      - Experimental hidden game\n\nNote: Do not try anything funny.' });
         break;
       case 'whoami':
-        newHistory.push({ type: 'output', content: 'Gaya - Fullstack Engineer, Problem Solver, UI Polish Enthusiast.' });
+        newHistory.push({ type: 'output', content: 'Samir Kumar Singh - AI Engineer & Full Stack Developer.' });
         break;
       case 'clear':
         setHistory([]);
@@ -141,7 +141,7 @@ const Terminal = () => {
     <div className="h-full w-full flex flex-col bg-[#1c1c1e] overflow-hidden rounded-b-xl">
       <div id="window-header" className="shrink-0" style={{backgroundColor: '#2d2d30', borderBottom: '1px solid #444', color: '#999'}}>
         <WindowControls target="terminal" />
-        <h2>gaya@portfolio: ~</h2>
+        <h2>samir@portfolio: ~</h2>
       </div>
 
       <div 
@@ -153,7 +153,7 @@ const Terminal = () => {
           if (entry.type === 'command') {
             return (
               <div key={i} className="mb-2">
-                <span className="font-bold">gaya@portfolio:~$</span>
+                <span className="font-bold">samir@portfolio:~$</span>
                 <span className="ml-2 text-white">{entry.content}</span>
               </div>
             );
@@ -195,7 +195,7 @@ const Terminal = () => {
         })}
         
         <div className="flex items-center flex-wrap">
-          <span className="font-bold whitespace-nowrap">gaya@portfolio:~$</span>
+          <span className="font-bold whitespace-nowrap">samir@portfolio:~$</span>
           <input
             id="terminal-input"
             type="text"

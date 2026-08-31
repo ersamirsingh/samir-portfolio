@@ -130,7 +130,7 @@ export const TerminalMobile = ({ onClose }) => {
   return (
     <AppShell title="Skills" bg="bg-[#1c1c1e]" onClose={onClose}>
       <div className="p-5 font-mono text-sm text-green-400">
-        <p className="mb-6"><span className="text-white">@Gaya ~ %</span> show tech stack</p>
+        <p className="mb-6"><span className="text-white">@Samir ~ %</span> show tech stack</p>
         <div className="flex flex-col gap-6">
           {techStack.map(ts => (
             <div key={ts.category}>
@@ -168,15 +168,15 @@ export const ContactMobile = ({ onClose }) => {
   return (
     <AppShell title="Contact" onClose={onClose}>
       <div className="px-5 py-8 flex items-center flex-col gap-6 text-center">
-        <img src="/images/me.jpg" className="w-[120px] h-[120px] rounded-full shadow-lg border-4 border-white" alt="Gaya" />
+        <img src="/images/me.jpg" className="w-[120px] h-[120px] rounded-full shadow-lg border-4 border-white" alt="Samir" />
         <div>
           <h2 className="text-2xl font-bold tracking-tight">Let's Connect</h2>
           <p className="text-gray-500 mt-2 text-[15px]">Got an idea? A bug to squash? Or just wanna talk tech? I'm in.</p>
         </div>
 
-        <a href="mailto:singhgaya031@gmail.com" className="w-full bg-blue-500 text-white rounded-xl py-3.5 font-semibold flex items-center justify-center gap-2 active:scale-95 transition-transform">
+        <a href="mailto:samirrgpv@gmail.com" className="w-full bg-blue-500 text-white rounded-xl py-3.5 font-semibold flex items-center justify-center gap-2 active:scale-95 transition-transform">
           <Mail size={20} />
-          singhgaya031@gmail.com
+          samirrgpv@gmail.com
         </a>
 
         <div className="flex w-full gap-3 mt-4">
@@ -197,7 +197,7 @@ export const ResumeMobile = ({ onClose }) => {
   const { openIsland, setProgress, closeIsland } = useIslandStore();
 
   const handleDownload = () => {
-    openIsland("download", "Gaya-Resume.pdf");
+    openIsland("download", "Samir_Singh_Resume.pdf");
 
     let p = 0;
     const interval = setInterval(() => {
@@ -217,12 +217,12 @@ export const ResumeMobile = ({ onClose }) => {
           <FileText size={48} />
         </div>
         <div>
-          <h2 className="text-xl font-bold">Gaya_Resume.pdf</h2>
+          <h2 className="text-xl font-bold">Samir_Singh_Resume.pdf</h2>
           <p className="text-gray-500 mt-1">PDF Document</p>
         </div>
         <a
-          href="/files/Gaya_Singh_FD.pdf"
-          download
+          href="/files/samir_singh_resume_ai.pdf"
+          download="Samir_Singh_Resume.pdf"
           onClick={handleDownload}
           className="mt-4 px-8 py-3.5 bg-gray-900 text-white font-semibold rounded-full active:scale-95 transition-transform"
         >

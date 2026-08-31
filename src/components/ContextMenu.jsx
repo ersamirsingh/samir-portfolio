@@ -29,7 +29,7 @@ const ContextMenu = () => {
 
   const menuItems = [
     { label: "New Folder", icon: <FolderPlus size={16} />, action: () => alert("New Folder functionality coming soon!") },
-    { label: "Get Info", icon: <Info size={16} />, action: () => alert("GayaOS v1.0.0 - Built with React & GSAP") },
+    { label: "Get Info", icon: <Info size={16} />, action: () => alert("SamirOS v1.0.0 - Built with React & GSAP") },
     { label: "Change Wallpaper", icon: <Monitor size={16} />, action: () => alert("Wallpaper gallery coming soon!") },
     { label: "Settings", icon: <Settings size={16} />, divider: true, action: () => alert("Settings opened") },
   ];

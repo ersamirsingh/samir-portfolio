@@ -34,55 +34,51 @@ const dockApps = [
 // =============================================================
 const techStack = [
   {
-    category: "Languages",
-    items: ["Python", "Java", "SQL", "JavaScript", "TypeScript"],
-  },
-  {
     category: "Frontend",
-    items: ["React.js", "Next.js", "JavaScript", "Tailwind", "GSAP", "HTML", "CSS"],
+    items: ["React.js", "Tailwind CSS", "Redux Toolkit", "Framer Motion", "HTML5", "CSS3", "JavaScript (ES6+)"],
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express", "FastAPI", "REST"],
+    items: ["TypeScript", "Node.js", "Express.js", "FastAPI", "WebSockets (Socket.io)", "REST APIs"],
   },
   {
-    category: "AI",
-    items: ["LangChain", "RAG", "Vector Search", "Prompt Engineering"],
+    category: "Databases & Caching",
+    items: ["MongoDB", "Redis", "Vector DB (Pinecone)", "Graph DB (Neo4j)", "Mongoose"],
   },
   {
-    category: "Databases",
-    items: ["PostgreSQL", "MongoDB", "Redis"],
+    category: "AI & Machine Learning",
+    items: ["RAG Systems (Vector & Graph RAG)", "LangGraph", "LangChain", "Gemini API", "OpenAI API"],
   },
   {
-    category: "DevOps",
-    items: ["Docker", "Redis", "Git", "GitHub", "Vercel", "Render", "Cloudinary"],
+    category: "DevOps & Tools",
+    items: ["Git", "GitHub", "Docker", "AWS (Lambda, ECS, DynamoDB, API Gateway)", "Vercel", "Render"],
   },
 ];
 
 // =============================================================
-// SOCIAL LINKS (PLACEHOLDERS)
+// SOCIAL LINKS
 // =============================================================
 const socials = [
   {
     id: 1,
-    text: "Github",
+    text: "GitHub",
     icon: "/icons/github.svg",
-    bg: "#f4656b",
-    link: "https://github.com/Gaya031",
+    bg: "#24292e",
+    link: "https://github.com/ersamirsingh",
+  },
+  {
+    id: 2,
+    text: "LinkedIn",
+    icon: "/icons/linkedin.svg",
+    bg: "#0077b5",
+    link: "https://linkedin.com/in/ersamirsingh",
   },
   {
     id: 3,
     text: "Codolio",
     icon: "/icons/code-xml.svg",
     bg: "#ff866b",
-    link: "https://codolio.com/profile/Gaya031",
-  },
-  {
-    id: 4,
-    text: "LinkedIn",
-    icon: "/icons/linkedin.svg",
-    bg: "#05b6f6",
-    link: "https://www.linkedin.com/in/gayasingh031/",
+    link: "https://www.codolio.com/profile/ersamirsingh",
   },
 ];
 
@@ -98,10 +94,11 @@ const photosLinks = [
 ];
 
 const gallery = [
-  { id: 1, img: "/images/1.jpg" },
-  { id: 2, img: "/images/2.jpg" },
-  { id: 3, img: "/images/3.jpg" },
-  { id: 4, img: "/images/4.jpg" },
+  { id: 1, img: "/my-images/ies-award.jpg" },
+  { id: 2, img: "/my-images/techpreneur-hackathon.jpg" },
+  { id: 3, img: "/my-images/nit-delhi-hackathon.jpg" },
+  { id: 4, img: "/my-images/bootcamp-iitbhu.jpg" },
+  { id: 5, img: "/my-images/brainstorming.jpg" },
 ];
 
 const desktopPosition = (top, left) => ({ top, left });
@@ -117,7 +114,7 @@ export {
 };
 
 // =============================================================
-// PROJECTS — WORK LOCATION (YOUR REAL PROJECTS)
+// PROJECTS — WORK LOCATION
 // =============================================================
 const WORK_LOCATION = {
   id: 1,
@@ -126,58 +123,10 @@ const WORK_LOCATION = {
   icon: "/icons/work.svg",
   kind: "folder",
   children: [
-    // PROJECT – Cortex (AI Code Intelligence)
+    // PROJECT 1 – OmniServe
     {
-      id: 11,
-      name: "Cortex - AI-Powered Code Intelligence Platform",
-      icon: "/images/folder.png",
-      kind: "folder",
-      desktopPosition: desktopPosition("23rem", "13rem"),
-      children: [
-        {
-          id: 1,
-          name: "About.txt",
-          icon: "/images/txt.png",
-          kind: "file",
-          fileType: "txt",
-          position: "top-8 left-10",
-          description: [
-            "Cortex is an AI-powered code intelligence platform that understands an entire software project instead of just a single file.",
-            "It indexes repositories into a knowledge graph, builds semantic embeddings, tracks architectural relationships, and gives project-aware AI assistance. Rather than acting as a simple code generator, Cortex helps developers understand large codebases, explain complex flows, analyze architecture, and make safer code changes using project-wide context.",
-            "Key highlights:",
-            " - Project-wide code understanding",
-            " - Knowledge graph generation",
-            " - Semantic code search",
-            " - AI-powered code explanation",
-            " - Architecture visualization",
-            " - Context-aware code assistance",
-          ],
-        },
-        {
-          id: 2,
-          name: "Demo.link",
-          icon: "/images/safari.png",
-          kind: "file",
-          fileType: "url",
-          href: "https://cortex-code.vercel.app/",
-          position: "top-10 right-20",
-        },
-        {
-          id: 3,
-          name: "Screenshot.png",
-          icon: "/images/image.png",
-          kind: "file",
-          fileType: "img",
-          position: "top-52 right-80",
-          imageUrl: "Coming Soon",
-        },
-      ],
-    },
-
-    // PROJECT 1 – Multi-vendor E-commerce
-    {
-      id: 5,
-      name: "RushCart - A MERN + FastAPI Multi-vendor E-commerce Marketplace",
+      id: 101,
+      name: "OmniServe - Hotel Order Infrastructure",
       icon: "/images/folder.png",
       kind: "folder",
       desktopPosition: desktopPosition("5rem", "3.5rem"),
@@ -190,39 +139,41 @@ const WORK_LOCATION = {
           fileType: "txt",
           position: "top-8 left-10",
           description: [
-            "This project is RushCart, a hyperlocal multi-vendor e-commerce platform built as a monorepo. It supports four main roles: buyers, sellers, delivery partners, and admins. Buyers can browse stores/products, manage carts, place orders, track deliveries, use wallets, and leave reviews. Sellers can onboard, upload KYC, manage products and orders, and track earnings/subscriptions. Admins handle seller approvals, commissions, refunds, payouts, banners, subscriptions, and reporting. Delivery partners get their own delivery workflow with live tracking and navigation.",
-            "Architecturally, it has three parts:",
-
-            " - A FastAPI backend with APIs for auth, products, orders, payments, delivery, search, wallet, reviews, payouts, banners, and more via the codebase.",
-            " - A React + Vite frontend with separate routes and dashboards for buyer, seller, admin, and delivery users.",
-            " - A Node.js + Socket.IO delivery microservice for live delivery tracking, map routing, and realtime location updates.",
+            "OmniServe — Online-Offline Hotel Order Management Infrastructure",
+            "B2B omni-channel hospitality manager bridging in-restaurant table QR ordering and remote deliveries into a synchronized ticket feed for kitchen display screens (KDS), driver dispatching, and sales registers.",
+            "Tech Stack: React.js, DaisyUI, Tailwind CSS, Node.js, Express.js, MongoDB, Redis, VectorDB, GraphDB, RAG",
+            "Key Metrics:",
+            " - 45,000+ orders synced",
+            " - 240+ tables mapped",
+            " - 95ms average latency",
+            " - 99.9% billing accuracy",
           ],
         },
         {
           id: 2,
-          name: "Demo.link",
+          name: "LiveDemo.link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://rush-cart-ten.vercel.app/",
+          href: "https://omniserve.vercel.app/",
           position: "top-10 right-20",
         },
         {
           id: 3,
-          name: "Screenshot.png",
-          icon: "/images/image.png",
+          name: "GitHub.link",
+          icon: "/images/safari.png",
           kind: "file",
-          fileType: "img",
-          position: "top-52 right-80",
-          imageUrl: "/images/rushcart.png",
+          fileType: "url",
+          href: "https://github.com/ersamirsingh/omniserve",
+          position: "top-30 right-20",
         },
       ],
     },
 
-    // PROJECT 2 – Linkly
+    // PROJECT 2 – WorkLink
     {
-      id: 6,
-      name: "Linkly",
+      id: 102,
+      name: "WorkLink - AI Workforce & Dispatch Platform",
       icon: "/images/folder.png",
       kind: "folder",
       desktopPosition: desktopPosition("14rem", "3.5rem"),
@@ -235,36 +186,41 @@ const WORK_LOCATION = {
           fileType: "txt",
           position: "top-5 right-10",
           description: [
-            "A smart link management + analytics tool.",
-            "Includes link tracking, QR generation, and AI-driven insights.",
-            "Built with MERN stack for high-performance API handling.",
+            "WorkLink — AI-Powered Workforce & Dispatch Management Platform",
+            "Dispatch management platform supporting multi-role access control (RBAC), wallet-driven lead routing, real-time alerts, and an AI recruitment matching layer to streamline candidate selection.",
+            "Tech Stack: JavaScript, Node.js, Express.js, MongoDB, Redis, React.js, JWT, Vector DB (Pinecone), Graph DB (Neo4j)",
+            "Key Metrics:",
+            " - 94% matching accuracy",
+            " - 850+ active workers",
+            " - 115ms latency",
+            " - 98% completion ratio",
           ],
         },
         {
           id: 2,
-          name: "Demo.link",
+          name: "LiveDemo.link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://url-shortner-pearl-chi.vercel.app/",
+          href: "https://worklink-frontend-2hr4.onrender.com/",
           position: "top-20 left-20",
         },
         {
           id: 3,
-          name: "Screenshot.png",
-          icon: "/images/image.png",
+          name: "GitHub.link",
+          icon: "/images/safari.png",
           kind: "file",
-          fileType: "img",
-          position: "top-52 left-80",
-          imageUrl: "/images/Linkly.jpeg",
+          fileType: "url",
+          href: "https://github.com/ersamirsingh/TIT-Hackathon",
+          position: "top-40 left-20",
         },
       ],
     },
 
-    // PROJECT 3 – FoodView
+    // PROJECT 3 – CineGraph RAG
     {
-      id: 7,
-      name: "Food-View",
+      id: 103,
+      name: "CineGraph RAG - Hybrid RAG Pipeline",
       icon: "/images/folder.png",
       kind: "folder",
       desktopPosition: desktopPosition("23rem", "3.5rem"),
@@ -277,77 +233,31 @@ const WORK_LOCATION = {
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "A food listing + browsing web application built with React and Node + Express.",
-            "Shows restaurants, dishes, filters, and real-time UX flow.",
-            "Designed for clean UI and fast performance.",
-            "Developed to showcase the ability of media handling into the application."
+            "CineGraph RAG — Hybrid RAG Pipeline with Vector & Graph Databases",
+            "Movie recommendations engine combining Vector RAG (Pinecone) and Graph RAG (Neo4j) with LangGraph workflows to ground LLM contexts.",
+            "Tech Stack: JavaScript, LangChain, LangGraph, Vector DB (Pinecone), Graph DB (Neo4j), Gemini API",
+            "Key Metrics:",
+            " - 180ms query speed",
+            " - 96.5% retrieval accuracy",
+            " - 0.2% hallucination rate",
           ],
         },
         {
           id: 2,
-          name: "Demo.link",
+          name: "GitHub.link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://food-view-75fl3pksh-yadavgaya031s-projects.vercel.app/",
+          href: "https://github.com/ersamirsingh/GenAI/tree/main/movie-rag",
           position: "top-10 right-20",
-        },
-        {
-          id: 3,
-          name: "Screenshot.png",
-          icon: "/images/image.png",
-          kind: "file",
-          fileType: "img",
-          position: "top-52 right-80",
-          imageUrl: "/images/food-view.jpeg",
         },
       ],
     },
 
-    // PROJECT 4 – News Summarizer
+    // PROJECT 4 – CodeX DSA
     {
-      id: 8,
-      name: "AI News Summarizer",
-      icon: "/images/folder.png",
-      kind: "folder",
-      desktopPosition: desktopPosition("32rem", "3.5rem"),
-      children: [
-        {
-          id: 1,
-          name: "About.txt",
-          icon: "/images/txt.png",
-          kind: "file",
-          fileType: "txt",
-          position: "top-5 left-10",
-          description: [
-            "A FastAPI-powered AI engine that summarizes daily trending news.",
-            "Integrated with MERN frontend. Produces audio + text summaries.",
-            "Optimized for speed, clarity, and structured output.",
-          ],
-        },
-        {
-          id: 2,
-          name: "Demo.link",
-          icon: "/images/safari.png",
-          kind: "file",
-          fileType: "url",
-          href: "https://news-summarizer-2-xlbc.onrender.com/",
-          position: "top-10 right-20",
-        },
-        {
-          id: 3,
-          name: "Screenshot.png",
-          icon: "/images/image.png",
-          kind: "file",
-          fileType: "img",
-          imageUrl: "/images/news-summarizer.jpeg",
-          position: "top-52 right-80",
-        },
-      ],
-    },
-    {
-      id: 9,
-      name: "PrepGenie - AI Powered Interview Preparation Platform",
+      id: 104,
+      name: "CodeX DSA - AI Practice Platform",
       icon: "/images/folder.png",
       kind: "folder",
       desktopPosition: desktopPosition("5rem", "13rem"),
@@ -358,35 +268,42 @@ const WORK_LOCATION = {
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
-          position: "top-12 left-10",
+          position: "top-5 left-10",
           description: [
-            "PrepGenie is a full-stack interview preparation app that helps a job seeker turn a resume plus a target job description into a personalized interview prep package. From the code, the core experience is: sign up/log in, upload a resume or write a short self-description, paste a job description, and generate an AI report with a match score, technical questions, behavioral questions, skill-gap tags, and a day-by-day preparation plan. The generated reports are saved per user and can be reopened later.",
-            "Technically, it’s a React + Vite frontend with route-protected pages and shared auth/interview context, backed by an Express/MongoDB API using JWT cookies for authentication. It sends the resume/self-description/job description to Groq, validates the structured JSON response with Zod, stores the result in MongoDB, and can also generate a tailored resume PDF through Puppeteer. So the short version is: this project is an AI-powered interview coach and report generator built as a MERN-style web app, with the currently implemented features centered on auth, report generation/history, detailed interview prep views, and downloadable tailored resume PDFs.",
+            "CodeX DSA — Full-Stack AI-Powered DSA Practice Platform",
+            "Coding platform helping learners practice algorithms with interactive visualizers, automated sandbox assessment, and step-by-step AI hints.",
+            "Tech Stack: React.js, Node.js, Express.js, MongoDB, Socket.io, Gemini API",
+            "Key Metrics:",
+            " - 12,000+ AI hints generated",
+            " - 85ms compiler speed",
+            " - 1,200+ active users",
           ],
         },
         {
           id: 2,
-          name: "Demo.link",
+          name: "LiveDemo.link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "#",
+          href: "https://codex-fronted.onrender.com/",
           position: "top-10 right-20",
         },
         {
           id: 3,
-          name: "Screenshot.png",
-          icon: "/images/image.png",
+          name: "GitHub.link",
+          icon: "/images/safari.png",
           kind: "file",
-          fileType: "img",
-          position: "top-52 right-80",
-          imageUrl: "Coming Soon",
+          fileType: "url",
+          href: "https://github.com/ersamirsingh/coding-platform",
+          position: "top-30 right-20",
         },
       ],
     },
+
+    // PROJECT 5 – Quantum Cart
     {
-      id: 10,
-      name: "Karigar - A Local Services Marketplace Connecting Customers with Skilled Workers",
+      id: 105,
+      name: "Quantum Cart - E-Commerce Microservice",
       icon: "/images/folder.png",
       kind: "folder",
       desktopPosition: desktopPosition("14rem", "13rem"),
@@ -399,28 +316,23 @@ const WORK_LOCATION = {
           fileType: "txt",
           position: "top-8 left-10",
           description: [
-            "this is a role-based service-booking platform where customers post repair jobs, workers discover and bid on nearby jobs, and admins manage marketplace operations.",
-            "It connects customers who need repair/home-service work with nearby workers or “karigars,” while giving admins tools to monitor jobs, disputes, users, ads, and platform revenue. The product positioning is “premium local repair dispatch,” with support for urgent job broadcasting, GPS-based worker matching, voice-first job details in local languages, wallet-based payments/fees, subscriptions, and trust/safety flows.",
-            "Tech-wise, it’s a React + Vite frontend and an Express + MongoDB backend, with Cloudinary for media uploads and Redis used around auth/session token handling.",
+            "Quantum Cart — High-Performance E-Commerce Backend & Cart Microservice",
+            "Scalable shopping cart and checkout pipeline resolving concurrent cart mutation race conditions with Redis distributed locks and atomic inventory checks.",
+            "Tech Stack: JavaScript, Node.js, Express.js, MongoDB, Redis, Stripe API",
+            "Key Metrics:",
+            " - 75ms checkout latency",
+            " - 100% inventory accuracy",
+            " - 8,500/sec concurrent requests",
           ],
         },
         {
           id: 2,
-          name: "Demo.link",
+          name: "GitHub.link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://worklink-frontend-2hr4.onrender.com/app/worker/feed",
+          href: "https://github.com/ersamirsingh/quantum-cart",
           position: "top-10 right-20",
-        },
-        {
-          id: 3,
-          name: "Screenshot.png",
-          icon: "/images/image.png",
-          kind: "file",
-          fileType: "img",
-          position: "top-52 right-80",
-          imageUrl: "/images/karigar.png",
         },
       ],
     },
@@ -428,7 +340,7 @@ const WORK_LOCATION = {
 };
 
 // =============================================================
-// EXPERIMENTS / LAB SECTION (Your mini-projects + learnings)
+// EXPERIMENTS / LAB SECTION (Hackathons & Competitions)
 // =============================================================
 const LAB_LOCATION = {
   id: 9,
@@ -437,10 +349,9 @@ const LAB_LOCATION = {
   icon: "/icons/flask-conical.svg",
   kind: "folder",
   children: [
-    // EXPERIMENT 1 — Chatbot
     {
       id: 1,
-      name: "LLM Chatbot",
+      name: "Techpreneur (IIT Jammu)",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-8",
@@ -448,33 +359,22 @@ const LAB_LOCATION = {
       children: [
         {
           id: 100,
-          name: "chatbot.txt",
+          name: "details.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-8 left-10",
           description: [
-            "A custom-trained chatbot using FastAPI + LLMs.",
-            "Understands context, maintains memory, and gives meaningful responses.",
-            "Built to learn about prompt engineering and memory architecture.",
+            "Status: Finalist",
+            "Project: Technological architectures to resolve local resource management limitations.",
+            "Role: Lead Full Stack Developer & Presenter",
           ],
-        },
-        {
-          id: 101,
-          name: "Demo.link",
-          icon: "/images/safari.png",
-          kind: "file",
-          fileType: "url",
-          position: "top-10 right-20",
-          href: "https://ai-chatbot-ne82.onrender.com/",
         },
       ],
     },
-
-    // EXPERIMENT 2 — QA Document System
     {
       id: 2,
-      name: "QA Document System",
+      name: "CodeSlayer (NIT Delhi)",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-25 left-32",
@@ -482,25 +382,78 @@ const LAB_LOCATION = {
       children: [
         {
           id: 200,
-          name: "qa-doc.txt",
+          name: "details.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-8 left-10",
           description: [
-            "A document-question-answering system built with embeddings + semantic search.",
-            "Returns structured outputs: Decision, Amount, Justification.",
-            "Built to learn RAG, chunking, and vector databases.",
+            "Status: Finalist",
+            "Project: High-performance developer tools under strict server environments.",
+            "Role: Backend Architect (TypeScript / Express)",
           ],
         },
-        { id: 201, name: "Demo.link", icon: "/images/safari.png", type:"file", fileType: "url", position: "top-10 right-20", href: "#" },
+      ],
+    },
+    {
+      id: 3,
+      name: "SynergiX (VITS-Delhi)",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-40 left-8",
+      windowPosition: "top-[11vh] left-10",
+      children: [
+        {
+          id: 300,
+          name: "details.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-8 left-10",
+          description: [
+            "Status: Finalist",
+            "Project: Automated enterprise multi-channel order feeds for small businesses.",
+            "Role: Lead Full Stack Engineer",
+          ],
+        },
+      ],
+    },
+    {
+      id: 4,
+      name: "Techno Innovation Challenge (TIT College)",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-55 left-32",
+      windowPosition: "top-[14vh] left-12",
+      children: [
+        {
+          id: 400,
+          name: "details.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-8 left-10",
+          description: [
+            "Status: Finalist",
+            "Project: Real-time synchronization portals for engineering teams.",
+          ],
+        },
+        {
+          id: 401,
+          name: "GitHub.link",
+          icon: "/images/safari.png",
+          kind: "file",
+          fileType: "url",
+          position: "top-10 right-20",
+          href: "https://github.com/kumarnitishbxr/TIC-Invetable",
+        },
       ],
     },
   ],
 };
 
 // =============================================================
-// ABOUT ME (BASED ON YOUR PERSONALITY)
+// ABOUT ME
 // =============================================================
 const ABOUT_LOCATION = {
   id: 2,
@@ -526,13 +479,37 @@ const ABOUT_LOCATION = {
       fileType: "txt",
       position: "top-60 left-80",
       description: [
-        "Hey, I'm Gaya - a MERN + FastAPI engineer obsessed with building real-world, production-grade systems.",
-        "I love designing architectures, solving hard backend problems, and experimenting with AI + automation.",
-        "Clean code, fast responses, and tough problem-solving are my favorite things.",
-        "If I'm not building something, I'm learning something new - and then building again.",
-        "Hey, I'm Gaya Singh, a Full Stack Developer focused on building scalable web applications and AI-powered products.",
-        "My primary stack is MERN, FastAPI, and modern AI tooling. I enjoy building production-grade backend systems, AI-powered applications, and solving challenging engineering problems.",
-        "Building scalable web applications and AI-powered developer tools with MERN, FastAPI, and modern AI.",
+        "Samir Kumar Singh",
+        "AI Engineer & Full Stack Developer based in Bhopal, India",
+        "Email: samirrgpv@gmail.com",
+        "Availability: Available for Full-Time Roles & Project Consultation",
+        "",
+        "Bio:",
+        "\"I am an aspiring AI Engineer and Full Stack Developer specializing in real-time architectures, hybrid RAG pipelines, and database optimizations. I combine modern backend services and intelligent AI models with fluid, high-performance web frameworks.\"",
+        "",
+        "Highlights & Key Metrics:",
+        " • Academic Branch Topper at IES College of Technology, Bhopal (Term 3: 8.59 GPA & Term 5: 9.29 GPA)",
+        " • 5x Hackathon Finalist (IIT Jammu Techpreneur, NIT Delhi CodeSlayer, VITS-Delhi SynergiX, TIT College TIC)",
+        " • 600+ Algorithmic Problems Solved (300+ LeetCode, 300+ GeeksforGeeks)",
+        " • 1,200+ GitHub Commits YTD",
+        "",
+        "Work & Leadership Experience:",
+        " 1. Virtual Full Stack Intern — eduTech (2024)",
+        "    - Developed user portals and course dashboards, optimizing state management hooks and database fetch patterns.",
+        "    - Tech: React, Tailwind CSS, Node.js, Express.js, MongoDB",
+        " 2. Hackathon Competitor & Finalist — National & Institutional Hackathons (2024 – Present)",
+        "    - Secured finalist positions in multiple national and institutional hackathons, building functional full-stack solutions under 36-hour time constraints.",
+        "",
+        "Education:",
+        " • B.Tech in Computer Science & Engineering — IES College of Technology, Bhopal (2023 – 2027) | Grade: 8.39 CGPA",
+        "   Honors: Gold Medalist / Academic Branch Topper in Term 3 (8.59 GPA) & Term 5 (9.29 GPA); Technical Lead at Coding Club.",
+        " • Higher Secondary Certificate (Class XII - CBSE) — Modern Public School (2023) | Grade: 82.4% (Science Stream)",
+        " • Secondary School Certificate (Class X - CBSE) — Modern Public School (2021) | Grade: 83.2%",
+        "",
+        "Certifications:",
+        " • AWS Certified Developer – Associate (Amazon Web Services)",
+        " • Meta Front-End Developer Professional Certificate (Meta / Coursera)",
+        " • MongoDB Certified Developer (MongoDB University)",
       ],
     },
   ],
@@ -550,10 +527,10 @@ const RESUME_LOCATION = {
   children: [
     {
       id: 1,
-      name: "Gaya-Resume.pdf",
+      name: "Samir_Singh_Resume.pdf",
       icon: "/images/pdf.png",
       fileType: "pdf",
-      href: "files/Gaya_Singh_FD.pdf",
+      href: "files/samir_singh_resume_ai.pdf",
     },
   ],
 };
