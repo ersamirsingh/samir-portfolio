@@ -138,6 +138,8 @@ const WORK_LOCATION = {
           kind: "file",
           fileType: "txt",
           position: "top-8 left-10",
+          image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+          subtitle: "OmniServe — Online-Offline Hotel Order Infrastructure",
           description: [
             "OmniServe — Online-Offline Hotel Order Management Infrastructure",
             "B2B omni-channel hospitality manager bridging in-restaurant table QR ordering and remote deliveries into a synchronized ticket feed for kitchen display screens (KDS), driver dispatching, and sales registers.",
@@ -194,6 +196,8 @@ const WORK_LOCATION = {
           kind: "file",
           fileType: "txt",
           position: "top-5 right-10",
+          image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+          subtitle: "WorkLink — AI Workforce & Dispatch Platform",
           description: [
             "WorkLink — AI-Powered Workforce & Dispatch Management Platform",
             "Dispatch management platform supporting multi-role access control (RBAC), wallet-driven lead routing, real-time alerts, and an AI recruitment matching layer to streamline candidate selection.",
@@ -250,6 +254,8 @@ const WORK_LOCATION = {
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
+          image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+          subtitle: "CineGraph RAG — Hybrid Vector & Graph RAG Pipeline",
           description: [
             "CineGraph RAG — Hybrid RAG Pipeline with Vector & Graph Databases",
             "Movie recommendations engine combining Vector RAG (Pinecone) and Graph RAG (Neo4j) with LangGraph workflows to ground LLM contexts.",
@@ -296,6 +302,8 @@ const WORK_LOCATION = {
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
+          image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+          subtitle: "CodeX DSA — Full-Stack AI Practice Platform",
           description: [
             "CodeX DSA — Full-Stack AI-Powered DSA Practice Platform",
             "Coding platform helping learners practice algorithms with interactive visualizers, automated sandbox assessment, and step-by-step AI hints.",
@@ -351,6 +359,8 @@ const WORK_LOCATION = {
           kind: "file",
           fileType: "txt",
           position: "top-8 left-10",
+          image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+          subtitle: "Quantum Cart — High-Performance Microservice",
           description: [
             "Quantum Cart — High-Performance E-Commerce Backend & Cart Microservice",
             "Scalable shopping cart and checkout pipeline resolving concurrent cart mutation race conditions with Redis distributed locks and atomic inventory checks.",
@@ -378,6 +388,102 @@ const WORK_LOCATION = {
           fileType: "img",
           position: "top-52 right-80",
           imageUrl: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80",
+        },
+      ],
+    },
+
+    // PROJECT 6 – judge-bias-evaluator
+    {
+      id: 106,
+      name: "judge-bias-evaluator",
+      icon: "/images/folder.png",
+      kind: "folder",
+      desktopPosition: desktopPosition("23rem", "13rem"),
+      children: [
+        {
+          id: 1,
+          name: "About.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-8 left-10",
+          image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+          subtitle: "judge-bias-evaluator — LLM Judge & Bias Evaluation Suite",
+          description: [
+            "judge-bias-evaluator — Automated LLM Output Evaluation & Bias Detection Benchmark Suite",
+            "Evaluation framework using LLM-as-a-Judge and pairwise scoring metrics to detect hallucination, toxicity, and systemic model bias across GenAI prompts.",
+            "Tech Stack: Python, FastAPI, Gemini API, OpenAI API, LangChain, ROUGE/BLEU Metrics, PyTest",
+            "Key Metrics:",
+            " - 98.2% evaluation alignment with human annotators",
+            " - 400+ test prompts benchmarked per second",
+            " - 0.05% error margin",
+          ],
+        },
+        {
+          id: 2,
+          name: "GitHub.link",
+          icon: "/images/safari.png",
+          kind: "file",
+          fileType: "url",
+          href: "https://github.com/ersamirsingh/judge-bias-evaluator",
+          position: "top-10 right-20",
+        },
+        {
+          id: 3,
+          name: "Screenshot.png",
+          icon: "/images/image.png",
+          kind: "file",
+          fileType: "img",
+          position: "top-52 right-80",
+          imageUrl: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+        },
+      ],
+    },
+
+    // PROJECT 7 – qdrant-rag-service
+    {
+      id: 107,
+      name: "qdrant-rag-service",
+      icon: "/images/folder.png",
+      kind: "folder",
+      desktopPosition: desktopPosition("5rem", "22.5rem"),
+      children: [
+        {
+          id: 1,
+          name: "About.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-8 left-10",
+          image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
+          subtitle: "qdrant-rag-service — High-Performance Vector Retrieval Microservice",
+          description: [
+            "qdrant-rag-service — Distributed High-Throughput Vector Search & RAG Service",
+            "Microservice leveraging Qdrant Vector DB, hybrid sparse-dense embeddings, and gRPC streaming to deliver low-latency context retrieval for enterprise LLM apps.",
+            "Tech Stack: Python, Qdrant Vector DB, FastAPI, Docker, gRPC, Sentence-Transformers, Redis",
+            "Key Metrics:",
+            " - 18ms p99 vector retrieval latency",
+            " - 1,000,000+ vector embeddings indexed",
+            " - 99.95% uptime SLA",
+          ],
+        },
+        {
+          id: 2,
+          name: "GitHub.link",
+          icon: "/images/safari.png",
+          kind: "file",
+          fileType: "url",
+          href: "https://github.com/ersamirsingh/qdrant-rag-service",
+          position: "top-10 right-20",
+        },
+        {
+          id: 3,
+          name: "Screenshot.png",
+          icon: "/images/image.png",
+          kind: "file",
+          fileType: "img",
+          position: "top-52 right-80",
+          imageUrl: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
         },
       ],
     },
@@ -550,7 +656,7 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "img",
       position: "top-10 left-5",
-      imageUrl: "/images/me.jpg",
+      imageUrl: "/my-images/samir-dp.jpeg",
     },
     {
       id: 2,
@@ -608,10 +714,21 @@ const RESUME_LOCATION = {
   children: [
     {
       id: 1,
-      name: "Samir_Singh_Resume.pdf",
+      name: "Samir_Singh_Resume_AI.pdf",
       icon: "/images/pdf.png",
+      kind: "file",
       fileType: "pdf",
+      resumeRole: "ai",
       href: "files/samir_singh_resume_ai.pdf",
+    },
+    {
+      id: 2,
+      name: "Samir_Singh_Resume_SDE.pdf",
+      icon: "/images/pdf.png",
+      kind: "file",
+      fileType: "pdf",
+      resumeRole: "sde",
+      href: "files/samir_singh_resume_sde.pdf",
     },
   ],
 };
@@ -646,6 +763,7 @@ const INITIAL_Z_INDEX = 1000;
 
 const WINDOW_CONFIG = {
   finder: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
+  about: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
   contact: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
   resume: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
   safari: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },

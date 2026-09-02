@@ -6,5 +6,6 @@ import Home from "./Home";
 import BootScreen from "./BootScreen";
 import CursorSpotlight from "./CursorSpotlight";
 import SpotlightSearch from "./SpotlightSearch";
+import Breadcrumbs from "./Breadcrumbs";
 
-export { Navbar, Welcome, Dock, WindowControls, Home, BootScreen, CursorSpotlight, SpotlightSearch };
+export { Navbar, Welcome, Dock, WindowControls, Home, BootScreen, CursorSpotlight, SpotlightSearch, Breadcrumbs };

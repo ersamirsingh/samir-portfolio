@@ -147,6 +147,26 @@ const SpotlightSearch = () => {
         closeSpotlight();
       },
     },
+    {
+      id: "proj-judge-bias",
+      title: "judge-bias-evaluator — Automated LLM Output & Bias Detection Benchmark Suite",
+      category: "Projects",
+      icon: <Code className="text-cyan-500" size={18} />,
+      action: () => {
+        window.open("https://github.com/ersamirsingh/judge-bias-evaluator", "_blank");
+        closeSpotlight();
+      },
+    },
+    {
+      id: "proj-qdrant-rag",
+      title: "qdrant-rag-service — Distributed High-Throughput Vector Search & RAG Service",
+      category: "Projects",
+      icon: <Code className="text-cyan-500" size={18} />,
+      action: () => {
+        window.open("https://github.com/ersamirsingh/qdrant-rag-service", "_blank");
+        closeSpotlight();
+      },
+    },
     // Hackathons
     {
       id: "hack-techpreneur",

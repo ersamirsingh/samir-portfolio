@@ -3,48 +3,72 @@ import gsap from "gsap";
 
 const CursorSpotlight = () => {
   const spotRef = useRef(null);
-  const posRef = useRef({ x: window.innerWidth / 2, y: window.innerHeight / 2 });
 
   useEffect(() => {
-    const el = spotRef.current;
-    if (!el) return;
+    const spot = spotRef.current;
+    if (!spot) return;
 
-    // Set initial position
-    gsap.set(el, {
-      x: posRef.current.x,
-      y: posRef.current.y,
+    let mouseX = window.innerWidth / 2;
+    let mouseY = window.innerHeight / 2;
+
+    // Use GSAP's ultra-fast quickTo for 120fps zero-lag hardware accelerated tracking
+    const xTo = gsap.quickTo(spot, "x", { duration: 0.04, ease: "power3.out" });
+    const yTo = gsap.quickTo(spot, "y", { duration: 0.04, ease: "power3.out" });
+
+    gsap.set(spot, {
+      x: mouseX,
+      y: mouseY,
       xPercent: -50,
       yPercent: -50,
+      scale: 1,
     });
 
     const onMove = (e) => {
-      posRef.current = { x: e.clientX, y: e.clientY };
-      gsap.to(el, {
-        x: e.clientX,
-        y: e.clientY,
-        duration: 0.55,
-        ease: "power2.out",
-        overwrite: "auto",
-      });
+      xTo(e.clientX);
+      yTo(e.clientY);
+
+      // Check if hovering interactive element for subtle dynamic feedback
+      const target = e.target;
+      const isInteractive =
+        target &&
+        (target.closest("button") ||
+          target.closest("a") ||
+          target.closest(".cursor-pointer") ||
+          target.closest("input") ||
+          target.closest("textarea"));
+
+      if (isInteractive) {
+        gsap.to(spot, {
+          scale: 1.15,
+          opacity: 0.85,
+          duration: 0.2,
+          overwrite: "auto",
+        });
+      } else {
+        gsap.to(spot, {
+          scale: 1,
+          opacity: 0.65,
+          duration: 0.2,
+          overwrite: "auto",
+        });
+      }
     };
 
-    window.addEventListener("mousemove", onMove);
+    window.addEventListener("mousemove", onMove, { passive: true });
     return () => window.removeEventListener("mousemove", onMove);
   }, []);
 
   return (
     <div
       ref={spotRef}
-      className="pointer-events-none fixed z-0"
+      className="pointer-events-none fixed top-0 left-0 z-[1] will-change-transform opacity-65 dark:opacity-80"
       style={{
-        width: 520,
-        height: 520,
+        width: 550,
+        height: 550,
         borderRadius: "50%",
         background:
-          "radial-gradient(circle, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.04) 40%, transparent 70%)",
+          "radial-gradient(circle, rgba(59, 130, 246, 0.12) 0%, rgba(147, 51, 234, 0.05) 45%, transparent 70%)",
         mixBlendMode: "screen",
-        top: 0,
-        left: 0,
       }}
     />
   );

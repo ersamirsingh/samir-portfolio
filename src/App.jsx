@@ -3,7 +3,7 @@ import { BootScreen, CursorSpotlight, Dock, Home, Navbar, Welcome, SpotlightSear
 import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { Draggable } from 'gsap/Draggable';
-import { Finder, Resume, Safari, Terminal, Text, Image, Contact, Photos } from '#windows';
+import { Finder, Resume, Safari, Terminal, Text, Image, Contact, Photos, AboutMe } from '#windows';
 import MobileApp from "./mobile/MobileApp"; // New Mobile Entry Point
 import DesktopWidgets from "./components/DesktopWidgets";
 import useContextMenuStore from "#store/contextMenu";
@@ -90,6 +90,7 @@ const App = () => {
           <Image />
           <Contact />
           <Photos />
+          <AboutMe />
           
           <Home />
           <Analytics />
